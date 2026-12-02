@@ -20,8 +20,8 @@
   ],
   "type": "module",
   "scripts": {
-    "build": "pnpm test && pnpm vite build && tsc && node scripts/copy-readme-to-dist.js",
-    "test": "pnpm vitest run --coverage && pnpm run lint",
+    "build": "pnpm vite build && tsc && node scripts/copy-readme-to-dist.js",
+    "test": "pnpm vitest run --coverage",
     "prebuild": "pnpm test",
     "prepublishOnly": "pnpm build",
     "lint": "pnpm eslint",
